@@ -1,0 +1,2 @@
+[Fundamentacion](https://docs.google.com/document/d/1r2iePHQK4euPCycuqqv6eZdmyx5vuhLWGwciI3Glu0c/edit?usp=sharing)
+[Tesina](https://docs.google.com/document/d/1T1Ajxn16RSWu2kZcUWhcWD_jOjtatI-l03xDsx0BchM/edit?usp=sharing)
