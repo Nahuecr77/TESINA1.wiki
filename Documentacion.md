@@ -1,2 +1,12 @@
+# Fundamentacion
 [Fundamentacion](https://docs.google.com/document/d/1r2iePHQK4euPCycuqqv6eZdmyx5vuhLWGwciI3Glu0c/edit?usp=sharing)
+
 [Tesina](https://docs.google.com/document/d/1T1Ajxn16RSWu2kZcUWhcWD_jOjtatI-l03xDsx0BchM/edit?usp=sharing)
+
+# base de datos
+
+[BASE DE DATOS-TESINA](https://docs.google.com/document/d/18trBr4c24n2Mjq0CD3gTOxKPJm6xSDZnf_8V7XWXnuU/edit?tab=t.0)
+
+# DISEÑO ESTETICO DE LA PAGINA
+
+[DISEÑO ESTETICO DE LA PAGINA](https://docs.google.com/document/d/1zeCV5YDgWudvj0E_WAdeVORb8OZoft82CTYijH4ZZBk/edit?tab=t.0)
