@@ -11,5 +11,5 @@
 
 [DISEÑO ESTETICO DE LA PAGINA](https://docs.google.com/document/d/1zeCV5YDgWudvj0E_WAdeVORb8OZoft82CTYijH4ZZBk/edit?tab=t.0)
 
-#Presentacion canva
+# Presentacion canva
 [Canva](https://www.canva.com/design/DAGvTjucj88/G3o999P_pxcoUy8P0zzVhA/view?utm_content=DAGvTjucj88&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h5ae15183b9)
